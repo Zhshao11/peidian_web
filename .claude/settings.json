@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth:*)",
+      "Read(//home/bl/.ssh/**)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('qt_gui.py'\\).read\\(\\)\\)\")",
+      "Bash(python -c \"import PyQt5; print\\('PyQt5 version:', PyQt5.QtCore.PYQT_VERSION_STR\\)\")",
+      "Bash(pip install:*)",
+      "Bash(python qt_gui.py)",
+      "Bash(apt-get install:*)",
+      "Bash(QT_QPA_PLATFORM=offscreen python qt_gui.py)",
+      "Bash(kill %1)",
+      "Bash(python -c ':*)",
+      "Read(//tmp/**)"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mv run_all_single.py pipeline_single_scene.py)",
+      "Bash(mv run_all_mix.py pipeline_mixed_scene.py)",
+      "Bash(mv device_dedup.py dedup_single_scene.py)",
+      "Bash(mv device_dedup_youhua.py dedup_mixed_scene.py)",
+      "Bash(mv extract_feature.py extract_faiss_feature.py)",
+      "Bash(git init:*)",
+      "Bash(git remote:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m ':*)",
+      "Bash(git config:*)",
+      "Bash(git branch:*)",
+      "Bash(git push:*)"
+    ]
+  }
+}
